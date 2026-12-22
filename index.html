@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Resume Builder</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="container">
+      <div id="form">
+        <h2>Resume Builder</h2>
+
+        <h3>Style</h3>
+        <button id="classicBtn">Classic</button>
+        <button id="modernBtn">Modern</button>
+        <br /><br />
+        <label>Color:</label>
+        <input type="color" id="colorBox" value="#2563eb" />
+        <label>Font:</label>
+        <select id="fontBox">
+          <option>Arial</option>
+          <option>Georgia</option>
+          <option>Courier New</option>
+        </select>
+        <button id="printBtn">Download PDF</button>
+
+        <h3>Personal</h3>
+        <label>Name:</label>
+        <input type="text" id="nameBox" />
+        <label>Job title:</label>
+        <input type="text" id="titleBox" />
+        <label>Email:</label>
+        <input type="text" id="emailBox" />
+        <label>Summary:</label>
+        <textarea id="summaryBox"></textarea>
+        <label>Skills (separate with commas):</label>
+        <input type="text" id="skillsBox" />
+
+        <h3>Education</h3>
+        <div id="eduList"></div>
+        <button id="addEdu">+ Add Education</button>
+
+        <h3>Projects</h3>
+        <div id="projList"></div>
+        <button id="addProj">+ Add Project</button>
+
+        <h3>Experience</h3>
+        <div id="expList"></div>
+        <button id="addExp">+ Add Experience</button>
+      </div>
+
+      <div id="resume">
+        <div id="rHeader">
+          <h1 id="rName">Your Name</h1>
+          <h3 id="rTitle">Job Title</h3>
+          <p id="rEmail"></p>
+        </div>
+
+        <h2>Summary</h2>
+        <p id="rSummary"></p>
+
+        <h2>Skills</h2>
+        <p id="rSkills"></p>
+
+        <h2>Education</h2>
+        <div id="rEdu"></div>
+
+        <h2>Projects</h2>
+        <div id="rProj"></div>
+
+        <h2>Experience</h2>
+        <div id="rExp"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
