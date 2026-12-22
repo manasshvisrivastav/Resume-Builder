@@ -1,0 +1,82 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+#container {
+  display: flex;
+}
+
+#form {
+  width: 40%;
+  height: 100vh;
+  overflow: auto;
+  padding: 20px;
+  background: #eeeeee;
+  box-sizing: border-box;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+#resume {
+  width: 60%;
+  padding: 30px;
+  box-sizing: border-box;
+  --accent: #2563eb;
+}
+
+#resume h2 {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+}
+
+#resume.classic #rHeader {
+  text-align: center;
+}
+
+#resume.modern #rHeader {
+  background: var(--accent);
+  color: white;
+  padding: 15px;
+}
+
+#resume.modern h2 {
+  border-bottom: none;
+  border-left: 6px solid var(--accent);
+  padding-left: 8px;
+}
+
+@media (max-width: 700px) {
+  #container {
+    flex-direction: column;
+  }
+  #form,
+  #resume {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@page {
+  size: A4;
+}
+
+@media print {
+  #form {
+    display: none;
+  }
+  #resume {
+    width: 100%;
+  }
+  #resume * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
